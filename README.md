@@ -28,7 +28,7 @@ tags:
 - image-to-audio-video
 - image-text-to-audio-video
 - ltx-2
-- ltx-2.3
+- ltx-2-3
 - ltx-video
 - ltxv
 - lightricks
