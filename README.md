@@ -33,7 +33,8 @@ tags:
 - ltxv
 - lightricks
 pinned: true
-demo: https://app.ltx.studio/ltx-2-playground/i2v---
+demo: https://app.ltx.studio/ltx-2-playground/i2v
+---
 
 # LTX-2.3 Model Card
 
