@@ -64,9 +64,7 @@ LTX-2.3 is a DiT-based audio-video foundation model designed to generate synchro
 - **Language(s):** English
 
 # Online demo
-LTX-2.3 is accessible right away via the following links:
-- [LTX-Studio text-to-video](https://app.ltx.studio/ltx-2-playground/t2v)
-- [LTX-Studio image-to-video](https://app.ltx.studio/ltx-2-playground/i2v)
+LTX-2.3 is accessible right away via the [API PLayground](https://console.ltx.video/playground/).
 
 # Run locally
 
