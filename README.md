@@ -39,10 +39,9 @@ demo: https://app.ltx.studio/ltx-2-playground/i2v
 # LTX-2.3 Model Card
 
 This model card focuses on the LTX-2.3 model, which is a significant update to the [LTX-2 model](https://huggingface.co/Lightricks/LTX-2) with improved audio and visual quality as well as enhanced prompt adherence.
-
-## If you want to dive in right to the code - it is available [here](https://github.com/Lightricks/LTX-2).
-
 LTX-2 was presented in the paper [LTX-2: Efficient Joint Audio-Visual Foundation Model](https://huggingface.co/papers/2601.03233).
+
+<span style="font-size:24px; color:blue; font-weight:bold">If you want to dive in right to the code - it is available [here](https://github.com/Lightricks/LTX-2).</span>
 
 LTX-2.3 is a DiT-based audio-video foundation model designed to generate synchronized video and audio within a single model. It brings together the core building blocks of modern video generation, with open weights and a focus on practical, local execution. 
 
