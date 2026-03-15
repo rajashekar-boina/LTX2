@@ -54,7 +54,7 @@ LTX-2.3 is a DiT-based audio-video foundation model designed to generate synchro
 | ltx-2.3-22b-dev                    | The full model, flexible and trainable in bf16                                                                     |
 | ltx-2.3-22b-distilled              | The distilled version of the full model, 8 steps, CFG=1                                                            |
 | ltx-2.3-22b-distilled-lora-384     | A LoRA version of the distilled model applicable to the full model                                                 |
-| ltx-2.3-spatial-upscaler-x2-1.0    | An x2 spatial upscaler for the ltx-2.3 latents, used in multi stage (multiscale) pipelines for higher resolution   |
+| ltx-2.3-spatial-upscaler-x2-1.1    | An x2 spatial upscaler for the ltx-2.3 latents, used in multi stage (multiscale) pipelines for higher resolution   |
 | ltx-2.3-spatial-upscaler-x1.5-1.0  | An x1.5 spatial upscaler for the ltx-2.3 latents, used in multi stage (multiscale) pipelines for higher resolution |
 | ltx-2.3-temporal-upscaler-x2-1.0   | An x2 temporal upscaler for the ltx-2.3 latents, used in multi stage (multiscale) pipelines for higher FPS         |
 
